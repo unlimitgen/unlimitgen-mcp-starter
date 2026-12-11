@@ -56,7 +56,7 @@ python3 -B verify_unlimitgen_mcp.py --client vscode --format config
 - [Документация HTTP API](https://unlimitgen.com/docs/api)
 - [Спецификация OpenAPI 3.1](https://unlimitgen.com/openapi.json)
 - [Тарифы UnlimitGen](https://unlimitgen.com/pricing)
-- [Статусы, файлы и квоты API](https://unlimitgen.com/docs/api/requests)
+- [Гайд: контент-план и автоматизация через MCP](https://unlimitgen.com/blog/kontent-plan-i-avtomatizaciya-smm-cherez-mcp)
 - Поддержка: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([unlimitgen.com/support](https://unlimitgen.com/support))
 
 ## Лицензия
