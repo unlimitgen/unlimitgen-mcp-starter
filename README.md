@@ -1,6 +1,18 @@
 # unlimitgen-mcp-starter
 
-Стартер и офлайн-валидатор конфигураций удалённого MCP-сервера [UnlimitGen](https://unlimitgen.com) для Claude Code, Codex, Cursor, VS Code, Gemini CLI и n8n.
+## Проверка без ключа
+
+Проверьте конфигурацию MCP и список поддерживаемых клиентов.
+
+```sh
+python3 -B verify_unlimitgen_mcp.py --dry-run
+```
+
+![Фрагмент результата локальной проверки](offline-preview.png)
+
+[Перейти к инструкции](https://unlimitgen.com/connect/claude-code?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=quickstart)
+
+Стартер и офлайн-валидатор конфигураций удалённого MCP-сервера [UnlimitGen](https://unlimitgen.com?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide) для Claude Code, Codex, Cursor, VS Code, Gemini CLI и n8n.
 
 > **English summary:** Zero-dependency Python 3.10+ generator and offline verifier for UnlimitGen Remote MCP Server (`https://api.unlimitgen.com/mcp`, Streamable HTTP, Bearer `ug_` key) covering Claude Code, Codex, Cursor, VS Code, Gemini CLI, and n8n without ever writing real secrets to config files.
 
@@ -42,22 +54,22 @@ python3 -B verify_unlimitgen_mcp.py --client vscode --format config
 
 ## Поддерживаемые клиенты
 
-- **Claude Code:** [инструкция на сайте](https://unlimitgen.com/connect/claude-code)
-- **Codex:** [инструкция на сайте](https://unlimitgen.com/connect/codex)
-- **Cursor:** [инструкция на сайте](https://unlimitgen.com/connect/cursor)
-- **VS Code:** [инструкция на сайте](https://unlimitgen.com/connect/vscode)
-- **Gemini CLI:** [инструкция на сайте](https://unlimitgen.com/connect/gemini)
-- **n8n:** [инструкция на сайте](https://unlimitgen.com/connect/n8n)
+- **Claude Code:** [инструкция на сайте](https://unlimitgen.com/connect/claude-code?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- **Codex:** [инструкция на сайте](https://unlimitgen.com/connect/codex?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- **Cursor:** [инструкция на сайте](https://unlimitgen.com/connect/cursor?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- **VS Code:** [инструкция на сайте](https://unlimitgen.com/connect/vscode?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- **Gemini CLI:** [инструкция на сайте](https://unlimitgen.com/connect/gemini?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- **n8n:** [инструкция на сайте](https://unlimitgen.com/connect/n8n?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
 
 ## Документация и ссылки
 
-- [Подключение по MCP](https://unlimitgen.com/docs/mcp)
-- [Все инструкции подключения клиентов](https://unlimitgen.com/connect)
-- [Документация HTTP API](https://unlimitgen.com/docs/api)
-- [Спецификация OpenAPI 3.1](https://unlimitgen.com/openapi.json)
-- [Тарифы UnlimitGen](https://unlimitgen.com/pricing)
-- [Гайд: контент-план и автоматизация через MCP](https://unlimitgen.com/blog/kontent-plan-i-avtomatizaciya-smm-cherez-mcp)
-- Поддержка: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([unlimitgen.com/support](https://unlimitgen.com/support))
+- [Подключение по MCP](https://unlimitgen.com/docs/mcp?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- [Все инструкции подключения клиентов](https://unlimitgen.com/connect?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- [Документация HTTP API](https://unlimitgen.com/docs/api?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- [Спецификация OpenAPI 3.1](https://unlimitgen.com/openapi.json?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- [Тарифы UnlimitGen](https://unlimitgen.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- [Гайд: контент-план и автоматизация через MCP](https://unlimitgen.com/blog/kontent-plan-i-avtomatizaciya-smm-cherez-mcp?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide)
+- Поддержка: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([unlimitgen.com/support](https://unlimitgen.com/support?utm_source=github&utm_medium=readme&utm_campaign=unlimitgen-mcp-starter&utm_content=guide))
 
 ## Лицензия
 
