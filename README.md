@@ -1,4 +1,6 @@
 # unlimitgen-mcp-starter
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-unlimitgen-unlimitgen-mcp-starter-980acd3a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-unlimitgen-unlimitgen-mcp-starter-980acd3a)
+
 
 ## Проверка без ключа
 
